@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fromtheashesfma.github.io/sitemap.xml
